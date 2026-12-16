@@ -15,13 +15,11 @@
   },
   "files": [
     "app",
-    "cli.js",
-    "LICENSE",
-    "README.md"
+    "cli.js"
   ],
   "type": "module",
   "scripts": {
-    "lint": "oxlint && oxfmt -c node_modules/@k03mad/oxlint-config/.oxfmtrc.json --check && tsc --noEmit",
+    "lint": "oxlint && oxfmt -c node_modules/@k03mad/oxlint-config/.oxfmtrc.json --check && tsc",
     "prepare": "husky || true"
   },
   "dependencies": {
